@@ -1,0 +1,137 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-family: 'Inter', sans-serif;
+}
+
+html {
+    min-width: 1440px;
+    height: 100%;
+}
+
+body {
+    font-family: var(--font-family);
+    font-weight: 400;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 1440px;
+    margin: 0 auto;
+    padding: 0 64px;
+}
+
+.header {
+    background: linear-gradient(90deg, #fedd2c 0%, #f9c201 100%);
+}
+
+.header .container {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+}
+
+.header__logo {}
+
+.header__nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.header__item {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 150%;
+    color: #555;
+}
+
+.header__contacts {
+    width: 188px;
+    height: 40px;
+}
+
+.header__phone {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 133%;
+    color: #555;
+}
+
+.header__description {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 133%;
+    color: #555;
+}
+
+.main {
+    padding-top: 32px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.menu__title {
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 120%;
+    color: #1c1c1c;
+}
+
+.menu__list {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    height: 304px;
+    list-style: none;
+}
+
+.menu__item {
+    height: 304px;
+}
+
+.menu__link {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: 16px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.menu__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.menu__label {
+    position: absolute;
+    bottom: 14px;
+    left: 16px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 133%;
+    color: #fff;
+}
