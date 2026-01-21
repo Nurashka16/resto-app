@@ -1,10 +1,4 @@
-*,
-*::before,
-*::after {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+@import url('./reset.css');
 
 :root {
     --font-family: 'Inter', sans-serif;
@@ -13,6 +7,8 @@
 html {
     min-width: 1440px;
     height: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
 }
 
 body {
@@ -20,6 +16,7 @@ body {
     font-weight: 400;
     min-height: 100vh;
     margin: 0;
+    overflow: hidden;
 }
 
 .container {
@@ -46,8 +43,6 @@ body {
     height: 72px;
 }
 
-.header__logo {}
-
 .header__nav ul {
     display: flex;
     gap: 24px;
@@ -58,6 +53,11 @@ body {
     font-weight: 600;
     font-size: 16px;
     line-height: 150%;
+    color: #555;
+    font-family: var(--font-family);
+}
+
+.header__item a {
     color: #555;
 }
 
@@ -71,6 +71,8 @@ body {
     font-size: 18px;
     line-height: 133%;
     color: #555;
+    float: right;
+    font-family: var(--font-family);
 }
 
 .header__description {
@@ -78,6 +80,7 @@ body {
     font-size: 12px;
     line-height: 133%;
     color: #555;
+    font-family: var(--font-family);
 }
 
 .main {
@@ -117,6 +120,18 @@ body {
     border-radius: 16px;
     text-decoration: none;
     color: inherit;
+    overflow: hidden;
+}
+
+.menu__link::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%);
+    pointer-events: none;
 }
 
 .menu__image {
@@ -124,6 +139,7 @@ body {
     height: 100%;
     object-fit: cover;
     border-radius: 16px;
+    display: block;
 }
 
 .menu__label {
