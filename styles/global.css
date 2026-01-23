@@ -1,0 +1,75 @@
+:root {
+    --font-family: 'Inter', sans-serif;
+    --color-primary: #1c1c1c;
+    --color-secondary: #fedd2c;
+    --color-accent: #f9c201;
+    --color-white: #fff;
+    --color-gray-dark: #555;
+    --color-gray-light: #727272;
+    --color-bg-light: #f4f4f4;
+
+    --border-radius: 16px;
+
+    --spacing-xxs: 4px;
+    --spacing-xs: 8px;
+    --spacing-s: 12px;
+    --spacing-sm: 16px;
+    --spacing-m: 24px;
+    --spacing-ml: 32px;
+    --spacing-l: 48px;
+    --spacing-xl: 64px;
+    --spacing-xxl: 96px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 600;
+    color: var(--color-primary);
+    font-family: var(--font-family);
+}
+
+p,
+span,
+div {
+    font-weight: 400;
+    color: var(--color-gray-light);
+    font-family: var(--font-family);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: opacity 0.2s ease;
+    font-family: var(--font-family);
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    transition: all 0.2s ease;
+    font-family: var(--font-family);
+}
+
+section {
+    padding-top: var(--spacing-lg);
+    padding-bottom: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}

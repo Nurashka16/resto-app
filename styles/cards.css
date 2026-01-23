@@ -1,0 +1,109 @@
+.cards-section {
+    height: 612px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-ml);
+
+}
+
+.card__link {
+    height: 468px;
+    width: 304px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    justify-content: space-between;
+    position: relative;
+    background: var(--color-white);
+}
+
+.card__image {
+    width: 100%;
+    height: 304px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    display: block;
+}
+
+.card__content {
+    height: 76px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--spacing-xxs);
+}
+
+.card__title {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 133%;
+    color: var(--color-primary);
+}
+
+.card__description {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--color-gray-light);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.card__btn {
+    border-radius: var(--border-radius);
+    padding: var(--spacing-sm) var(--spacing-m);
+    width: 100%;
+    height: 56px;
+    background: var(--color-bg-light);
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 133%;
+    text-align: center;
+    color: var(--color-primary);
+}
+
+.card__link_vegan::before {
+    content: '';
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 36px;
+    height: 36px;
+    background: url("../icons/sub/vegetarian.svg") no-repeat center / contain;
+    pointer-events: none;
+}
+
+.card__link_hot::after {
+    content: '';
+    position: absolute;
+    top: 8px;
+    right: 50px;
+    width: 36px;
+    height: 36px;
+    background: url("../icons/sub/sharp.svg") no-repeat center / contain;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.card__link_sea::before {
+    content: '';
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 36px;
+    height: 36px;
+    background: url("../icons/sub/seafood.svg") no-repeat center / contain;
+    pointer-events: none;
+    z-index: 6;
+}
